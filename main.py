@@ -9,7 +9,10 @@ REVIEW_BITS = [
 ]
 
 def main():
-    print(" ".join(REVIEW_BITS))
+    line = REVIEW_BITS[0]
+    for bit in REVIEW_BITS[1:]:
+        line = line + " " + bit
+    print(line)
 
 
 if __name__ == "__main__":
